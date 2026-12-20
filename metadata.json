@@ -1,0 +1,6 @@
+{
+  "name": "IronPulse Gym",
+  "description": "Member, fee tracking, and WhatsApp bot hub for IronPulse Gym.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
